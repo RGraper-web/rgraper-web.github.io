@@ -48,3 +48,9 @@ Edit `src/model.ts` to change the providers, services, availability labels, and 
 All provider identities, review counts, ratings, verification markers, and availability are fictional demonstration data. The inquiry form prepares a local preview; it does not contact a provider or transmit the entered details to a server. Form values are discarded when the profile closes.
 
 Local fonts use the SIL Open Font License; notices are included in `public/fonts/`.
+
+## Languages
+
+English and Russian are available through the header control. [Open the Russian version](https://rgraper-web.github.io/service-directory-demo/ru/). The choice is kept in the page URL. Switching inside the app preserves the current form state. Translations are maintained in `src/ru.json`, and the standalone build includes both language routes.
+
+[Документация на русском](README.ru.md)

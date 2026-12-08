@@ -46,3 +46,9 @@ Menu and add-on rates are configurable in `src/model.ts`. Amounts are in USD. Du
 Prices are illustrative. Generating a summary does not contact a venue, collect a payment, or reserve an event. Source packages are maintained separately from the published static files.
 
 Local fonts use the SIL Open Font License; the notices are included in `public/fonts/`.
+
+## Languages
+
+English and Russian are available through the header control. [Open the Russian version](https://rgraper-web.github.io/grand-hall-calculator/ru/). The choice is kept in the page URL. Switching inside the app preserves the current form state. Translations are maintained in `src/ru.json`, and the standalone build includes both language routes.
+
+[Документация на русском](README.ru.md)

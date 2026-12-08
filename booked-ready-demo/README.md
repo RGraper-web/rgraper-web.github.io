@@ -47,3 +47,9 @@ The local storage key is `rg.booked-ready.bookings.v1`. Invalid stored records a
 Appointments exist only in the visitor’s browser. No email is sent, no external calendar is contacted, and availability is not shared across devices. Clearing browser storage removes the saved appointments. Use test contact details when exploring the flow.
 
 Local fonts use the SIL Open Font License; notices are included in `public/fonts/`.
+
+## Languages
+
+English and Russian are available through the header control. [Open the Russian version](https://rgraper-web.github.io/booked-ready-demo/ru/). The choice is kept in the page URL. Switching inside the app preserves the current form state. Translations are maintained in `src/ru.json`, and the standalone build includes both language routes.
+
+[Документация на русском](README.ru.md)
