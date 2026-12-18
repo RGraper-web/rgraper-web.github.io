@@ -2,7 +2,7 @@
 
 [Open the portfolio](https://rgraper-web.github.io/) · [Русская версия](https://rgraper-web.github.io/ru/) · [Discuss a project on Fiverr](https://www.fiverr.com/rgaper)
 
-A warm editorial engineering portfolio with interactive case studies and three standalone browser apps.
+A product-focused engineering portfolio featuring MacFileFlow, Home Finance, WOL Export, and eight additional project case studies, including three standalone browser apps.
 
 ## Live demos
 
