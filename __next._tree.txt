@@ -3,4 +3,4 @@
 :HL["/fonts/manrope-latin.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"(en)","h":112,"c":"$Q2"}]]
-0:{"b":"J1UDKD4QTYo-BW8P8Xr9C","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Pv7xbyvSVsj4_C6QBXilA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
